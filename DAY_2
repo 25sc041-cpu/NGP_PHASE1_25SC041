@@ -121,6 +121,20 @@ class Main {
 
 	}
 }
+11.LEAP YEAR OR NIT A LEAP YEAR
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj = new Scanner(System.in);
+		int a = obj.nextInt();
+		if(a%400  == 0||a%4==0 && a%100!=0)
+			System.out.print("Leap year");
+		else
+			System.out.print("not leap year");
+
+	}
+}
+
 
 
 
