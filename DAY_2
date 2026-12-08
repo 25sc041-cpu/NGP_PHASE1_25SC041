@@ -41,4 +41,17 @@ class Main{
      System.out.println(ch);
     }
 }
+6.EQUAL AND NOT EQUAL PROGRAM
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+     Scanner obj = new Scanner(System.in);
+     int a = obj.nextInt();
+     if(a==0)
+     System.out.print("Equal");
+     else
+     System.out.print("Not Equal");
+    } 
+}
+
 
