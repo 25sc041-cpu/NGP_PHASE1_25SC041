@@ -80,6 +80,19 @@ class Main {
 			System.out.print("Zero");
 	}
 }
+9.DIVISIBLE AND NOT DIVISIBLE BY 3
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner obj = new Scanner(System.in);
+		int a = obj.nextInt();
+		if(a%3 == 0)
+			System.out.print("DIVISIBLE BY 3");
+		else
+			System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS " + a%3);
+	}
+}
+
 
 
 
