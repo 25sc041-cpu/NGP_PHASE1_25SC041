@@ -1,6 +1,16 @@
+1.BY USING ESCAPE SEQUENCE
 public class Main
 {
 	public static void main(String[] args) {
 		System.out.println("NGP \"CS\" batch");
 	}
+}
+2.UNIT DIGIT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+     Scanner obj = new Scanner(System.in);
+     int a = obj.nextInt();
+     System.out.println(a%8);
+    }
 }
