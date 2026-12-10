@@ -18,7 +18,7 @@ class Main {
 	}
 }
 
-2.
+2.CHECK PRIME NUMBER OR NOT A PRIME NUMBER
 import java.util.*;
 class Main {
 	public static void main (String[] args) {
@@ -41,5 +41,31 @@ class Main {
 		}
 	}
 }
+3.CONDITION OF ALL THE NUMBER IS A PRIME NUMBER OR NOT A PRIME NUMBER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int e=sc.nextInt();
+
+
+		for(int j=n; j<=e; j++) {
+			int c=0;
+			for(int i=2; i<=j/2 ; i++) {
+				if(j%i==0)
+					c=c+1;
+
+			}
+			if(c==0)
+				System.out.println(j+" is a prime number");
+			else
+				System.out.println(j+" is not a prime number");
+
+		}
+	}
+}
+
+
 
 
