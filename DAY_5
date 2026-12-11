@@ -1,1 +1,369 @@
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int col;
+		int row;
+		for(row=0; row<n; row++,System.out.println()) {
+			for(col=0; col<n; col++) {
+				if(row==0||row==n-1||col==0||col==n-1)
+					System.out.print("*");
+				else
+					System.out.print(" ");
+			}
+		}
 
+	}
+}
+
+OUTPUT
+5
+*****
+*   *
+*   *
+*   *
+*****
+
+_____________________________________________________________________________________________________________________________
+
+
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int col;
+		int row;
+		for(row=0; row<n; row++,System.out.println()) {
+			for(col=0; col<n; col++) {
+					if(row==col||row+col==n-1)
+					System.out.print("*");
+					else
+					System.out.print(" ");
+					
+			}
+		}
+
+	}
+}
+
+OUTPUT
+5
+*   *
+ * * 
+  *  
+ * * 
+*   *
+
+
+____________________________________________________________________________________________
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int col;
+		int row;
+		for(row=0; row<n; row++,System.out.println()) {
+			for(col=0; col<n; col++) {
+					if(row==col||row+col==n-1||row==0||row==n-1||col==0||col==n-1)
+					System.out.print("*");
+					else
+					System.out.print(" ");
+					
+			}
+		}
+
+	}
+}
+
+
+
+20
+********************
+**                **
+* *              * *
+*  *            *  *
+*   *          *   *
+*    *        *    *
+*     *      *     *
+*      *    *      *
+*       *  *       *
+*        **        *
+*        **        *
+*       *  *       *
+*      *    *      *
+*     *      *     *
+*    *        *    *
+*   *          *   *
+*  *            *  *
+* *              * *
+**                **
+********************
+__________________________________________________________________________________________________________________
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int col;
+		int row;
+		for(row=0; row<n; row++,System.out.println()) {
+			for(col=0; col<n; col++) {
+					if((row+col) %2 == 0)
+					System.out.print("0");
+					else
+					System.out.print("1");
+					
+			}
+		}
+
+	}
+}
+
+5
+01010
+10101
+01010
+10101
+01010
+
+___________________________________________________________________________________________________________________________
+
+NOTES :
+
+Data Structures 
+• When memory is allocated continuously, the memory blocks are 
+organized in a systematic manner. 
+• Data from the program is stored in the main memory (RAM). To store 
+and access this data efficiently, it must be arranged in an organized way.  
+• The method of organizing and managing data in memory is called a Data 
+Structure. 
+Definition: 
+A Data Structure is a way of organizing, storing, and managing data in memory 
+so that it can be accessed and modified efficiently. 
+Array 
+The most basic and widely used data structure is the Array. 
+What is an Array? 
+An array is a collection of elements of the same data type stored in 
+contiguous memory locations.
+Scalar Variable 
+A scalar variable can store only one value. 
+int n; 
+float f; 
+double x; 
+char ch; 
+Variable Stores 
+n 
+f 
+x 
+One integer 
+One float 
+One double 
+Variable Stores 
+ch 
+Array 
+int a[]=new int[5]; 
+One character 
+Stores 5 integer values using a single variable name.
+Advantages of Array 
+1. Stores multiple values using one variable name.  
+2. Memory is allocated continuously.  
+3. Easy access using index values.  
+4. Reduces the number of variables.  
+Syntax: 
+datatype arrayname[]=new datatype[];
+
+______________________________________________________________________________________________
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		for(int i=0;i<n;i++)
+		arr[i]=sc.nextInt();
+		for(int i=0;i<n;i++)
+		System.out.print(arr[i]+" ");
+	}
+}
+
+OUTPUT:
+3
+1 2 3
+1 2 3 
+
+
+_________________________________________________________________________________________________________
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		int sum=0;
+		for(int i=0;i<n;i++)
+		arr[i]=sc.nextInt();
+		for(int i=0;i<n;i++)
+		sum=sum+arr[i];
+		System.out.print(sum+" ");
+	}
+}
+
+OUTPUT:
+4
+1 2 3 4 
+10 
+_____________________________________________________________________________
+
+
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		int oddcount=0;
+		int evencount=0;
+		for(int i=0; i<n; i++) {
+			arr[i]=sc.nextInt();
+			if(arr[i]%2==0)
+				evencount=evencount+1;
+			else
+				oddcount=oddcount+1;
+		}
+		System.out.println(evencount);
+		System.out.println(oddcount);
+	}
+}
+
+
+OUTPUT
+4
+1 2 3 4 
+2
+2
+____________________________________________________________________________
+
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int b=sc.nextInt();
+		a=a^b;
+		b=a^b;
+		a=a^b;
+		System.out.println("After swapping the value of a "+a);
+		System.out.println("After swapping the value of b "+b);
+
+	}
+}
+
+OUTPUT:
+5
+7
+After swapping the value of a 7
+After swapping the value of b 5
+__________________________________________________________________________________________________________
+
+
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		for(int i=0; i<n; i++) {
+			arr[i]=sc.nextInt();
+		}
+		for(int i=n-1; i>=0; i--) {
+			System.out.print(arr[i]+" ");
+
+
+		}
+
+
+	}
+}
+OUTPUT:
+5
+1 2 3 4 5 
+5 4 3 2 1 
+
+______________________________________________________________________________________________________________
+
+
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		int arr[]=new int[n];
+		int sum=0,avg=0;
+		int count=0;
+		for(int i=0; i<n; i++) {
+			arr[i]=sc.nextInt();
+			int s=0;
+			int e=n-1;
+			while(s<e){
+			    int temp=arr[s];
+			    arr[s]=arr[e];
+			    arr[e]=temp;
+			    s++;
+			    e--;
+			}
+		}
+			for(int i=0; i<n; i++) {
+			    System.out.print(arr[i]+" ");
+			}
+			
+	}
+}
+
+OUTPUT
+5
+1 2 3 4 5 
+5 2 3 4 1 
+
+___________________________________________________________________________
+
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int sum=0,avg=0;
+        int count=0;
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+            if(arr[i]%2==0 && arr[i]%3==0){
+                count++;
+                sum=sum+arr[i];
+                avg = sum/count;
+            }
+        }
+        float ans=(float)avg;
+        System.out.printf("%.2f",ans);
+    }
+}
+
+
+
+OUTPUT
+3
+45 67 1
+0.00
+
+___________________________________________________________________________________________________
