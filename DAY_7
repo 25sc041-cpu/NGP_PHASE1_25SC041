@@ -176,5 +176,96 @@ OUTPUT:
 Priya@123
 pRIYA@123
 __________________________________________________________________________________________________________
+10.PRINTING WORDS INTO  REVERSE WORDS
+import java.util.*;
+class Main {
+	public static void main(String args[]) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine();
+		String rev=" ";
+		for(char ch:s.toCharArray()) {
+			rev=ch+rev;
+		}
+			System.out.println(rev);
+		
+	}
+}
+OUTPUT:
+priyadharshini
+inihsrahdayirp 
+____________________________________________________________________________________________________
+11.PRINT EXPECT THE DUPLICATE WORDS
+import java.util.*;
+class Main {
+	public static void main(String args[]) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine();
+		int arr[]=new int[256];
+		for(char ch:s.toCharArray()) 
+			arr[ch]++;
+		for(int i=0;i<256;i++){
+		    if(arr[i]==1)
+			System.out.print((char)(i));
+		}
+	}
+}
 
 
+OUTPUT:
+bottle
+belo
+______________________________________________________________________________________________________________
+12.PRINT THE NUMBER OF WORDS PRINTED
+import java.util.*;
+class Main {
+	public static void main(String args[]) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine();
+		int arr[]=new int[256];
+		for(char ch:s.toCharArray()) 
+			arr[ch]++;
+		for(int i=0;i<256;i++){
+		    if(arr[i]>0)
+			System.out.println((char)(i)+":"+arr[i]);
+		}
+	}
+}
+
+
+OUTPUT:
+ppppprrrrrrriiiiyyyyyaaaaaddddhhhhaaaarrrrssssiiiinnnniiiimmmmmrrrrrrr
+a:9
+d:4
+h:4
+i:12
+m:5
+n:4
+p:5
+r:18
+s:4
+y:5
+_____________________________________________________________________________________________________________________________________________
+
+
+import java.util.*;
+class Main {
+	public static void main(String args[]) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine();
+		String rev="";
+		
+		for(char ch:s.toCharArray()) {
+			rev=ch+rev;
+		}
+		if(s.equals(rev)){
+			System.out.println("ITS PALINDROME");
+			}else{
+			System.out.println("ITS NOT A PALINDROME");
+			}
+	}
+}
+
+OUTPUT:
+Rraraararrarrarrarrarr
+ITS PALINDROME
+________________________________________________________________________________________________________________________________
