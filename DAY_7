@@ -269,3 +269,60 @@ OUTPUT:
 Rraraararrarrarrarrarr
 ITS PALINDROME
 _________________________________________________________________________________________________________________________________
+
+import java.util.*;
+public class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        String s2=sc.nextLine();
+        StringBuilder sb=new StringBuilder(s1);
+        sb.append(s2);
+        System.out.println(sb);
+    }
+}
+
+OUTPUT:
+PRIYA
+DHARSHINI
+PRIYADHARSHINI
+
+__________________________________________________________________________________________________
+
+import java.util.*;
+public class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        int n=sc.nextInt();
+        int m=sc.nextInt();
+        StringBuilder sb=new StringBuilder(s1);
+        sb.delete(n,m);
+        System.out.println(sb);
+    }
+}
+
+OUTPUT:
+PRIYADHARSHINI
+4 5
+PRIYDHARSHINI
+
+__________________________________________________________________________________________________________________________________
+import java.util.*;
+public class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        int i=sc.nextInt();
+        StringBuilder sb=new StringBuilder(s1);
+        sb.deleteCharAt(i);
+        System.out.println(sb);
+    }
+}
+
+OUTPUT
+PRIYADHARSHINI
+3
+PRIADHARSHINI
+
+_______________________________________________________________________
