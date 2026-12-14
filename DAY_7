@@ -1,1 +1,180 @@
+1.SINGLE INPUT AND OUTPUT-SINGLE WORD
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String n=sc.nextLine();
+        System.out.println(n);
+    }
+}
+
+
+
+OUTPUT:
+PRIYADHARSHINI M
+PRIYADHARSHINI M
+
+___________________________________________________________________________________________________
+2.1.SINGLE INPUT AND OUTPUT-MULTIPLE WORD
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String n=sc.next();
+        System.out.println(n);
+    }
+}
+
+OUTPUT:
+PRIYADHARSHINI M
+PRIYADHARSHINI
+
+
+______________________________________________________________________________________________________________
+3.NO OF CHAR IN A STRING
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int c=0;
+        for(char ch:s.toCharArray())
+        c++;
+        System.out.println(c);
+    }
+}
+
+OUTPUT:
+PRIYADHARSHINI M
+16
+
+____________________________________________________________________________________________________
+4.NO OF WORDS IN THE STRING
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int w=0;
+        for(char ch:s.toCharArray()){
+            if(ch == ' ')
+        
+        w++;
+        }
+        System.out.println("Number of words : "+(w+1));
+    }
+}
+
+
+OUTPUT:
+
+
+WE ARE GOING TO TRIP
+Number of words : 5
+
+________________________________________________________________________________________________________________
+5.NUMBER OF VOWELS IN THE SENTENCE
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int w=0;
+        for(char ch:s.toCharArray()){
+            if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+        
+        w++;
+        }
+        System.out.println("Number of vowels in the sentence "+(w));
+    }
+}
+
+OUTPUT:
+PRIYADHARSHINI M
+Number of vowels in the sentence 5
+
+________________________________________________________________________________________________
+6.NUMBER OF VOWELS IN THE GIVEN SENTENCE WITHOUT GIVING UPPER AND LOWERCASE
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine().toUppercase();
+        int w=0;
+        for(char ch:s.toCharArray()){
+            if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='u')
+        
+        w++;
+        }
+        System.out.println("Number of vowels in the sentence "+(w));
+    }
+}
+
+OUTPUT:
+PRIYADHARSHINI M
+Number of vowels in the sentence 5
+________________________________________________________________________________________________
+
+7. LOWER TO UPPERCASE USING ACCIP VALUE
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+           ch=(char)(ch+32);
+        
+        System.out.print(ch);
+        }
+    }
+}
+
+OUTPUT:
+PPRIYADHARSHINI
+priyadharshini
+__________________________________________________________________________________
+8. UPPER TO LOWERCASE USING ACCIP VALUE
+
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+           ch=(char)(ch-32);
+        
+        System.out.print(ch);
+        }
+    }
+}
+
+
+OUTPUT:
+priyadharshini
+PRIYADHARSHINI
+_____________________________________________________________________________________________________________
+9.
+
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+            if(ch>='A' && ch<='Z')
+            System.out.print((char)(ch+32));
+            else if(ch>='a' && ch<='z')
+            System.out.print((char)(ch-32));
+           else
+           System.out.print(ch);
+        }
+    }
+}
+
+
+OUTPUT:
+Priya@123
+pRIYA@123
+__________________________________________________________________________________________________________
+
 
