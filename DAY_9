@@ -1,1 +1,132 @@
 
+1.USING CONSTRUCTOR:
+class Main{
+    Main(){
+        System.out.println("HI");
+        
+    }
+    public static void main (String[] args) {
+        Main m=new Main();
+        System.out.println("HELLO");
+    }
+    }
+    
+OUTPUT:
+HI
+HELLO
+
+_______________________________________________________________________
+2.DEFAULT CONSTRUCTOR
+class Main{
+  int rollno;
+  String name;
+    Main(){
+        System.out.println(rollno+" "+name);
+        
+    }
+    public static void main (String[] args) {
+        Main m=new Main();
+        
+    }
+    }
+    
+
+OUTPUT:
+0 null
+______________________________________________________________________________________________
+
+3.USING THIS METHOD:
+import java.util.*;
+class Main{
+  int rollno;
+  String name;
+    Main(int n,String s){
+        this.rollno=n;
+        this.name=s;
+        System.out.println(rollno+" "+name);
+        
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        String s=sc.nextLine();
+        Main m=new Main(n,s);
+        
+    }
+    }
+    
+
+OUTPUT:
+41 priya
+41  priya
+__________________________________________________________________________________________________
+
+4.
+import java.util.*;
+class Main{
+  int rollno;
+  String name;
+    Main(int n,String s){
+        this.rollno=n;
+        this.name=s;
+        
+        
+    }
+    Main(Main m){
+        m.rollno=41;
+        m.name="priya";
+    }
+    void display(){
+        System.out.println(rollno+" "+name);
+    }
+    
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        String s=sc.nextLine();
+        Main m=new Main(n,s);
+        Main p=new Main(m);
+        
+        m.display();
+        
+    }
+    }
+    
+
+OUTPUT:
+41 PRIYA
+41 priya
+___________________________________________________________________________________________________________________
+5.Calculate Area of Rectangle
+Question: Initialize length and breadth using a constructor and calculate the area.
+  import java.util.*;
+class Main{
+  int length;
+  int breadth;
+    Main(int l,int b){
+        this.length=l;
+        this.breadth=b;
+        
+    }
+   
+    void display(){
+        System.out.println(length*breadth);
+    }
+    
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int l=sc.nextInt();
+        int b=sc.nextInt();
+        Main m=new Main(l,b);
+        
+        m.display();
+        
+    }
+    }
+    
+
+OUTPUT:
+41 42
+1722
+
+_______________________________________________________________________________________________
