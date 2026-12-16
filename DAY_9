@@ -130,3 +130,45 @@ OUTPUT:
 1722
 
 _______________________________________________________________________________________________
+
+
+6.Calculate Simple Interest
+Question: Initialize principal, rate and time using a constructor.
+
+import java.util.*;
+class Main{
+  float principalintrest;
+  float rate;
+  float time;
+  
+    Main(float p,float r,float t){
+        this.principalintrest=p;
+        this.rate=r;
+        this.time=t;
+        
+        
+    }
+   
+    void display(){
+        System.out.println((principalintrest*rate*time)/100);
+    }
+    
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        float p=sc.nextFloat();
+        float r=sc.nextFloat();
+        float t=sc.nextFloat();
+        Main m=new Main(p,r,t);
+        
+        m.display();
+        
+    }
+    }
+    
+
+
+OUTPUT:
+1000 5 4
+200.0
+
+_______________________________________________________________________________________________________
