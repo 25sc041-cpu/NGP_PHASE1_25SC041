@@ -1,1 +1,321 @@
+1.SINGLE INHERITANCE:
+
+class grandfather{
+    void gen1(){
+        System.out.println("silver");
+        
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+public class Main{
+    public static void main(String args[]){
+        father f=new father();
+        grandfather g=new father();
+        g.gen1();
+        f.gen2();
+        f.gen1();
+    }
+}
+
+OUTPUT:
+silver
+gold
+silver
+
+
+___________________________________________________________________________________________
+2.MULTILEVEL INHERITANCE
+
+class grandfather{
+    void gen1(){
+        System.out.println("silver");
+        
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("diamond");
+    }
+}
+public class Main{
+    public static void main(String args[]){
+        son s=new son();
+        grandfather g=new father();
+        s.gen3();
+        s.gen2();
+        s.gen1();
+    }
+}
+
+OUTPUT:
+diamond
+gold
+silver
+
+__________________________________________________________________________________________________________
+3.HIERARCHIAL INHERITANCE
+
+
+class father{
+    void gen1(){
+        System.out.println("SILVER");
+        
+    }
+}
+class son extends father{
+    void gen2(){
+        System.out.println("GOLD");
+    }
+}
+class daughter extends father{
+    void gen3(){
+        System.out.println("DIAMOND");
+    }
+}
+public class Main{
+    public static void main(String args[]){
+        System.out.println("FATHER PROPERTY");
+        father f=new father();
+        f.gen1();
+        System.out.println("SON PROPERTY");
+        son s=new son();
+        s.gen2();
+        s.gen1();
+        System.out.println("DAUGHTER PROPERTY");
+        daughter d=new daughter();
+        d.gen3();
+        d.gen1();
+    }
+}
+
+
+OUTPUT:
+FATHER PROPERTY
+SILVER
+SON PROPERTY
+GOLD
+SILVER
+DAUGHTER PROPERTY
+DIAMOND
+SILVER
+
+
+_____________________________________________________________________________________________________________________________
+
+4.HYBRID INHERITANCE
+
+class grandfather{
+    void gen1(){
+        System.out.println("SILVER");
+        
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("GOLD");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("DIAMOND");
+    }
+}
+class mother extends father{
+    void gen4(){
+        System.out.println("PLATINUM");
+    }
+}
+public class Main{
+    public static void main(String args[]){
+        System.out.println("GRANDFATHER PROPERTY");
+        grandfather g=new grandfather();
+        g.gen1();
+        System.out.println("FATHER PROPERTY");
+        father f=new father();
+        f.gen2();
+        f.gen1();
+        System.out.println("SON PROPERTY");
+        son s=new son();
+        s.gen3();
+        s.gen2();
+        s.gen1();
+        System.out.println("MOTHER PROPERTY");
+        mother m=new mother();
+        m.gen4();
+        m.gen2();
+        m.gen1();
+    }
+}
+
+
+OUTPUT:
+
+GRANDFATHER PROPERTY
+SILVER
+FATHER PROPERTY
+GOLD
+SILVER
+SON PROPERTY
+DIAMOND
+GOLD
+SILVER
+MOTHER PROPERTY
+PLATINUM
+GOLD
+SILVER
+
+__________________________________________________________________________
+
+5.ERROR :FINAL CLASS
+
+final class A{
+    void display(){
+        System.out.print("HI");
+    }
+}
+class B extends A{
+    void display(){
+        System.out.println("HELLO");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        B obj=new B();
+        obj.display();
+    }
+}
+
+ERROR:
+Main.java:6: error: cannot inherit from final A
+class B extends A{
+                ^
+1 error
+__________________________________________________________________________________________________________
+
+6.FINAL METHOD:
+class A{
+    final void display(){
+        System.out.print("HI");
+    }
+}
+class B extends A{
+    void display(){
+        System.out.println("HELLO");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        B obj=new B();
+        obj.display();
+    }
+}
+
+ERROR:
+Main.java:7: error: display() in B cannot override display() in A
+    void display(){
+         ^
+  overridden method is final
+1 error
+
+__________________________________________________________________________________________
+
+
+
+6.
+class A{
+     void display(){
+        System.out.print("HI");
+    }
+}
+class B extends A{
+    void display(){
+        System.out.println("HELLO");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        final int f=3;
+        f=4;
+        B obj=new B();
+        obj.display();
+    }
+}
+
+ERROR:
+Main.java:14: error: cannot assign a value to final variable f
+        f=4;
+        ^
+1 error
+
+___________________________________________________________________________________
+
+
+7.
+class BankAccount {
+	private String accountHolder;
+	private double balance;
+	BankAccount(String accountHolder, double balance) {
+		this.accountHolder = accountHolder;
+		this.balance = balance;
+	}
+	public String getAccountHolder() {
+		return accountHolder;
+	}
+
+	public double getBalance() {
+		return balance;
+	}
+	public void deposit(double amount) {
+		if (amount > 0) {
+			balance = balance + amount;
+			System.out.println("Amount deposited successfully");
+		} else {
+			System.out.println("Invalid deposit amount");
+		}
+	}
+	public void withdraw(double amount) {
+		if (amount > 0 && amount <= balance) {
+			balance = balance - amount;
+			System.out.println("Amount withdrawn successfully");
+		} else {
+			System.out.println("Insufficient balance or invalid amount");
+		}
+	}
+}
+
+public class Main {
+	public static void main(String[] args) {
+
+		BankAccount b = new BankAccount("Priya", 5000);
+
+		System.out.println("Account Holder: " + b.getAccountHolder());
+		System.out.println("Initial Balance: " + b.getBalance());
+
+		b.deposit(2000);
+		b.withdraw(1000);
+
+		System.out.println("Final Balance: " + b.getBalance());
+	}
+}
+
+
+
+OUTPUT:
+Account Holder: Priya
+Initial Balance: 5000.0
+Amount deposited successfully
+Amount withdrawn successfully
+Final Balance: 6000.0
+
+__________________________________________________________________________________________________________________
+
 
