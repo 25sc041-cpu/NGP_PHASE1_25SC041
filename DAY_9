@@ -158,6 +158,7 @@ class Main{
         float p=sc.nextFloat();
         float r=sc.nextFloat();
         float t=sc.nextFloat();
+
         Main m=new Main(p,r,t);
         
         m.display();
