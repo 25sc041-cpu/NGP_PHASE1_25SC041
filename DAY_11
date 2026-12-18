@@ -310,6 +310,34 @@ Area of Triangle: 4.25
 
 _______________________________________________________________________________
 
+abstract class Vehicle{
+    abstract void start();
+}
+class car extends Vehicle{
+    void start(){
+        System.out.println("Car starts by using key");
+    }
+}
+class bike extends Vehicle{
+    void start(){
+        System.out.println("Bike starts by selfstart");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        car obj1 = new car();
+        obj1.start();
+        bike obj2 = new bike();
+        obj2.start();
+    }
+}
+
+
+OUTPUT:
+Car starts by using key
+Bike starts by selfstart
+
+____________________________________________________________________________________________________
 
                                                  
 
