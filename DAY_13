@@ -1,1 +1,219 @@
+1.HASHSET:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		HashSet<Integer> hs = new HashSet<>();
+		hs.add(10);
+		hs.add(20);
+		hs.add(30);
+		System.out.println(hs);
+		hs.remove(10);
+		System.out.println(hs);
+		System.out.println(hs.contains(10));
+		System.out.println(hs.size());
+		System.out.println(hs.isEmpty());
+		HashSet<Integer> hs2 = new HashSet<>();
+		hs2.add(20);
+		hs2.add(30);
+		System.out.println(hs2);
+		System.out.println(hs.addAll(hs2));
+		hs.retainAll(hs2);
+		System.out.println(hs2);
+		Iterator<Integer> it = hs.iterator();
+    while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+	}
+}
 
+OUTPUT:
+[20, 10, 30]
+[20, 30]
+false
+2
+false
+[20, 30]
+false
+[20, 30]
+20
+30
+
+___________________________________________________________________________________________
+
+2.LINKEDHASHSET:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+		lhs.add(10);
+		lhs.add(20);
+		lhs.add(30);
+		System.out.println(lhs);
+		lhs.remove(10);
+		System.out.println(lhs);
+		System.out.println(lhs.contains(20));
+		System.out.println(lhs.size());
+		System.out.println(lhs.isEmpty());
+		LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+		lhs2.add(20);
+		lhs2.add(30);
+		lhs.addAll(lhs2);
+		lhs.removeAll(lhs2);
+		System.out.println(lhs);
+		lhs.retainAll(lhs2);
+		System.out.println(lhs);
+		System.out.println(lhs);
+		Iterator<Integer> it = lhs.iterator();
+		while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+	}
+}
+
+
+OUTPUT:
+[10, 20, 30]
+[20, 30]
+true
+2
+false
+[]
+[]
+[]
+________________________________________________________________________________________________________
+3.TREE SET:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		TreeSet<Integer> ts = new TreeSet<>();
+		ts.add(30);
+		ts.add(10);
+		ts.add(20);
+		ts.add(60);
+		ts.add(70);
+		ts.add(50);
+		System.out.println(ts);
+		ts.remove(10);
+		System.out.println(ts);
+		System.out.println(ts.contains(30));
+		System.out.println(ts.size());
+		System.out.println(ts.isEmpty());
+		System.out.println(ts);
+		TreeSet<Integer> ts1 = new TreeSet<>();
+		ts1.add(10);
+		ts1.add(20);
+
+		TreeSet<Integer> ts2 = new TreeSet<>();
+		ts2.add(20);
+		ts2.add(30);
+
+		ts2.addAll(ts1);
+		System.out.println(ts2);
+		ts2.removeAll(ts1);
+		System.out.println(ts2);
+		ts2.retainAll(ts);
+		System.out.println(ts2);
+		Iterator<Integer> it = ts.iterator();
+		while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+        System.out.println(ts.first());
+        System.out.println(ts.last());
+        System.out.println(ts.higher(20));
+        System.out.println(ts.lower(20));
+        System.out.println(ts.ceiling(25));
+        System.out.println(ts.floor(25));
+        System.out.println(ts.pollFirst());
+        System.out.println(ts);
+        System.out.println(ts.pollLast());
+        System.out.println(ts);
+        System.out.println(ts.descendingSet());
+        System.out.println(ts.subSet(30, 60));
+
+	}
+}
+
+
+OUTPUT:
+[10, 20, 30, 50, 60, 70]
+[20, 30, 50, 60, 70]
+true
+5
+false
+[20, 30, 50, 60, 70]
+[10, 20, 30]
+[30]
+[30]
+20
+30
+50
+60
+70
+20
+70
+30
+null
+30
+20
+20
+[30, 50, 60, 70]
+70
+[30, 50, 60]
+[60, 50, 30]
+[30, 50]
+
+__________________________________________________________________________________________________________________________________________
+4.QUEUE:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Queue<Integer> q = new LinkedList<>();
+		q.add(10);
+		q.add(20);
+		q.add(30);
+		q.add(40);
+		q.add(50);
+		q.add(60);
+		q.add(70);
+		q.add(80);
+		System.out.println(q);
+		q.offer(90);
+		System.out.println(q.offer(90));
+		System.out.println(q);
+		System.out.println(q.remove());
+		System.out.println(q);
+		System.out.println(q.poll());
+		System.out.println(q);
+		System.out.println(q.element());
+		System.out.println(q);
+		System.out.println(q.peek());
+		System.out.println(q);
+		System.out.println(q.size());
+		System.out.println(q.isEmpty());
+		System.out.println(q.contains(100));
+		q.clear();
+		System.out.println(q);
+
+
+	}
+}
+
+
+OUTPUT:
+[10, 20, 30, 40, 50, 60, 70, 80]
+true
+[10, 20, 30, 40, 50, 60, 70, 80, 90, 90]
+10
+[20, 30, 40, 50, 60, 70, 80, 90, 90]
+20
+[30, 40, 50, 60, 70, 80, 90, 90]
+30
+[30, 40, 50, 60, 70, 80, 90, 90]
+30
+[30, 40, 50, 60, 70, 80, 90, 90]
+8
+false
+false
+[]
+
+__________________________________________________________________________________________________________
