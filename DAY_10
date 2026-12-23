@@ -8,7 +8,7 @@ class grandfather{
 }
 class father extends grandfather{
     void gen2(){
-        System.out.println("gold");
+        System.out.println("gold"); 
     }
 }
 public class Main{
