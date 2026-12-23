@@ -1,1 +1,108 @@
+1.TAIL RECRUSION:
+import java.util.*;
+class Main{
+    static void display(int n){
+        if(n>0){
+            System.out.print(n+" ");
+            display(n-1);
+        }
+        
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n =sc.nextInt();
+        display(n);
+    }
+}
 
+OUTPUT:
+5
+5 4 3 2 1 
+________________________________________________
+2.HEAD RECURSION:
+import java.util.*;
+class Main{
+    static void display(int n){
+        if(n>0){
+            display(n-1);
+            System.out.print(n+" ");
+        }
+        
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n =sc.nextInt();
+        display(n);
+    }
+}
+
+OUTPUT:
+5
+1 2 3 4 5 
+_______________________________________________________________
+3.SUM OF N NATURAL NUMBER:
+import java.util.*;
+class Main{
+    static int sum=0;
+    static void display(int n){
+        if(n>0){
+            display(n-1);
+            sum=sum+n;
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n =sc.nextInt();
+        display(n);
+        System.out.println(sum);
+    }
+}
+
+OUTPUT:
+123
+7626
+________________________________________________________________________________________
+4.FACTORIAL:
+import java.util.*;
+class Main{
+    static int sum=0;
+    static int fact(int n){
+        if(n==0||n==1){
+           return 1; 
+        }else{
+        return n*fact(n-1);
+}
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n =sc.nextInt();
+        int f=fact(n);
+        System.out.print(f);
+    }
+}
+
+OUTPUT:
+5
+120
+________________________________________________________________
+5.FIBONACCI NUMBER:
+import java.util.*;
+class Main{
+    static int fib(int n){
+        if(n==0||n==1)
+           return n;
+           return fib(n-1)+fib(n-2);
+
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n =sc.nextInt();
+        int ans=fib(n);
+        System.out.print(ans);
+    }
+}
+
+OUTPUT:
+7
+13
+________________________________________________________________________________________
