@@ -166,7 +166,7 @@ ENTER THE CHOICE
 4.display
 5.Exit
 ENTER THE CHOICE
-
+5
 ______________________________________________________________________________________________________________________
 
 import java.util.*;
@@ -281,3 +281,51 @@ Enter the choice:
 5
 
 _____________________________________________________________________________________________________________________________
+
+import java.util.*;
+class Main{
+    static char arr[];
+    static int top=-1;
+    static void push(char ch){
+        arr[++top]=ch;
+    }
+    static char pop(){
+        return arr[top--];
+    }
+    static boolean isEmpty(){
+        return top==-1;
+    }
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        String str=obj.nextLine();
+        arr=new char[str.length()];
+        boolean valid=true;
+        for(int i=0;i<str.length();i++){
+            char ch=str.charAt(i);
+            if(ch=='('||ch=='{'||ch=='[')
+            push(ch);
+            else if(ch==')'||ch=='}'||ch==']'){
+                if(isEmpty()){
+                    valid=false;
+                    break;
+                }
+                char t=pop();
+                if((ch==')'&& t!='(')||(ch=='}'&& t!='{')||(ch==']'&& t!='[')){
+                    valid =false;
+                    break;
+                }
+            }
+            
+        }
+        if(!isEmpty())
+        valid = false;
+        if(valid)
+        System.out.print("Valid");
+        else
+        System.out.print("Invalid");
+    }
+}
+OUTPUT:
+{}(
+Invalid
+_________________________________________________________________________________
