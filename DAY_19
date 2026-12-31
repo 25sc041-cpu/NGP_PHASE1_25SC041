@@ -1,1 +1,125 @@
+1.QUEUE USING LINKED LIST:
+import java.util.*;
+class Node {
+	int data;
+	Node next;
+	Node(int d) {
+		this.data=d;
+		this.next=null;
+	}
+}
+class Queue {
+    Node front,rear;
+    Queue(){
+        this.front=null;
+        this.rear=null;
+    }
+     void enqueue(int d) {
+         Node n=new Node(d);
+         if(rear==null){
+             front=n;
+             rear=n;
+         }else{
+             rear.next=n;
+             rear=n;
+         }
+         System.out.print(rear.data+" ");
+     }
 
+    void dequeue() {
+	if(front ==null) {
+		System.out.print("Queue is Empty");
+		return;
+	}
+	System.out.print(front.data+" ");
+	front=front.next;
+    }
+    
+    void display() {
+	if(front ==null) {
+		System.out.println("Queue is Empty");
+		return;
+	}
+	Node temp=front;
+	while(temp!=null){
+	    System.out.print(temp.data+" ");
+	    temp=temp.next;
+	}
+	System.out.println();
+}
+
+
+}
+class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		Queue q=new Queue();
+		while(true) {
+			System.out.println("1.Enqueue");
+			System.out.println("2.Dequeue");
+			System.out.println("3.display");
+			System.out.println("4.Exit");
+			System.out.println("ENTER THE CHOICE");
+			int n=sc.nextInt();
+			switch(n) {
+			case 1:
+				System.out.println("ENTER THE ELEMENT");
+				int d=sc.nextInt();
+				q.enqueue(d);
+				break;
+			case 2:
+				q.dequeue();
+				break;
+			case 3:
+				q.display();
+				break;
+			case 4:
+				return;
+			default:
+				System.out.println("INVALID CHOICE");
+			}
+		}
+	}
+}
+
+
+
+
+OUTPUT:
+1.Enqueue
+2.Dequeue
+3.display
+4.Exit
+ENTER THE CHOICE
+1
+ENTER THE ELEMENT
+41
+41 1.Enqueue
+2.Dequeue
+3.display
+4.Exit
+ENTER THE CHOICE
+51
+ENTER THE ELEMENT
+51
+51 1.Enqueue
+2.Dequeue
+3.display
+4.Exit
+ENTER THE CHOICE
+2
+41 1.Enqueue
+2.Dequeue
+3.display
+4.Exit
+ENTER THE CHOICE
+3
+51 
+1.Enqueue
+2.Dequeue
+3.display
+4.Exit
+ENTER THE CHOICE
+4
+
+____________________________________________________________________________________________________________
